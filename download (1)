@@ -1,0 +1,9 @@
+# Do not commit downloaded website assets or local secrets
+*_files/
+*.html
+*.zip
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
